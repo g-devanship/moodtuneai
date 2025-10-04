@@ -1,0 +1,7 @@
+
+speechrecognition
+pyaudio
+gtts
+google-generativeai
+requests
+python-dotenv
